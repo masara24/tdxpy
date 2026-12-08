@@ -1,20 +1,17 @@
 # Serve
 
-### Folder
+### Install
 
-there are different servers
+- py
 
-- httpd
+```
+pip install numpy -i https://pypi.tuna.tsinghua.edu.cn/simple
+pip install pandas -i https://pypi.tuna.tsinghua.edu.cn/simple
+pip install backtrader -i https://pypi.tuna.tsinghua.edu.cn/simple
+pip install vectorbt -i https://pypi.tuna.tsinghua.edu.cn/simple
+pip install ta-lib -i https://pypi.tuna.tsinghua.edu.cn/simple
+pip install matplotlib -i https://pypi.tuna.tsinghua.edu.cn/simple
+```
 
-1. simple
-2. download
+- test
 
-- bottle
-
-1. python
-2. download
-
-- flask
-
-1. simple
-2. download
